@@ -3,7 +3,7 @@
 Aquí encontraréis la información más relevante para este proyecto.
 
 
-Ayuda
+[Ayuda](https://github.com/AngelJRomero21/RedLinuxClick/wiki/Ayuda)
 
 
 
