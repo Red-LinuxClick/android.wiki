@@ -1,0 +1,1 @@
+Bienvenido a la Wiki de Red LinuxClick, aca subiremos todo tipo de documentacion de Red LinuxClick
