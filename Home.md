@@ -2,10 +2,9 @@
 
 Aquí encontraréis la información más relevante para este proyecto.
 
+Documentacion del Codigo
 
-[Ayuda](https://github.com/AngelJRomero21/RedLinuxClick/wiki/Ayuda)
-
-
+[Documentacion De USO](https://github.com/AngelJRomero21/RedLinuxClick/wiki/Ayuda)
 
 
 FAQs
