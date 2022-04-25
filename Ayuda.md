@@ -1,10 +1,10 @@
 # Creacion de Paginas, Grupos, Cuentas etc 
 
 
-# 1 Como Crearse Una Cuenta en Red LinuxClick
+## 1 Como Crearse Una Cuenta en Red LinuxClick
 
 
-# 1.1 Como Crear Una Pagina en Red LinuxClick
+## 1.1 Como Crear Una Pagina en Red LinuxClick
 
 Para crear una página en red linuxclick debes ir al apartado Páginas:
 
@@ -38,13 +38,13 @@ Felicidades por crear una página en Red LinuxClick
 
 
 
-# 1.2 Como Crear Un Grupo
+## 1.2 Como Crear Un Grupo
 
 
-# 1.3 Como Crear Un Blog 
+## 1.3 Como Crear Un Blog 
 
-# 1.4 Como Crear un Chat Grupal
+## 1.4 Como Crear un Chat Grupal
 
 # Publicidad
 
-# 2.1 Como Crear Una Campaña Publicitaria
+## 2.1 Como Crear Una Campaña Publicitaria
